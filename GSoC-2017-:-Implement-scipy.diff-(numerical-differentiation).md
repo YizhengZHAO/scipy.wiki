@@ -1,7 +1,11 @@
 ## Sub-org
 Scipy  
+## Prior project with numerical analysis:
+1. Realize inverse rasterization process by using B-spline  
+2. Build an adaptive interpolation method for zooming bitmap base on the edge information  
+3. In a river pollution problem, build differential equation and then use the interpolation polynomial numerical solution to find the numerical solution
 ## Student Info
-Python is my favorite develop language and I am willing to make my own contributing to community. I have 2 years experience with python. I am familiar with scipy both as user and developer. I majored in math in college and I am familiar numerical analysis and numerical differentiation  
+Python is my favorite develop language and I am willing to make my own contributing to community. I have 2 years experience with python. I am familiar with scipy both as user and developer. I majored in math in college and I am familiar numerical analysis and numerical differentiation.  
 * **Name:** Yizheng Zhao  
 * **Resume:** <https://s3.amazonaws.com/yizheng/resume.pdf>  
 * **Email:** yizhengz@andrew.cmu.edu  
