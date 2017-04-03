@@ -20,7 +20,6 @@ Python is my favorite develop language and I am willing to make my own contribut
 ## Project Info
 ### Proposal Title
 Implement scipy.diff (numerical differentiation)  
-### Proposal Abstract
 #### Deliverables
 At the end of this project, the scipy will be enhanced with following:
 * A sub-package under scipy.diff from numdifftools code and some of code from statsmodels
